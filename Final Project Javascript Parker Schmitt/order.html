@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Plane Menu</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <h1 class="gradient-header">Javascript airlines</h1>
+  <div class="plane-container">
+    
+    <img src="plane.png" alt="Plane" class="plane-img">
+    
+    <div class="menu-buttons">
+      <a id="homebutton" href="#home">Home</a>
+      <a id="aboutbutton" href="#about">About</a>
+      <a id="contactbutton" href="#contact">Contact</a>
+    </div>
+  </div>
+    <div class="card-container">
+  
+
+
+<div class="planes">
+  <div class="card-inner">
+<h6 id="flightheader">text</h6>
+<p class="p11" id="flightdescription">text</p>
+<p class="p12" id="flights"></p>
+</div>
+<div class="card-container-second">
+  <div class="card-second">
+    <img src="customflight.webp" alt="Custom Flight image">
+    <div class="card-content-second">
+      <h3 id="cardonetitle">To Custom Destination</h3>
+      <p id="cardoneparagraph">Create your own unique flight experience</p>
+
+    <p id="cardoneabout"></p>
+    </div>
+  </div>
+
+<div class="view" id="contact">
+        <section class="contact-page section-shell" aria-labelledby="contact-page-title">
+         
+          <p class="eyebrow"><span class="eyebrow-dot"></span> <span id="contact-day">Create Your Custom Flight</span></p>
+          <div class="contact-page-grid">
+            <div class="contact-page-copy">
+              <h1 id="contact-page-title" class="form-header">Make your own flight </h1>
+              <p>Choose your destination and preferred plane to create your custom flight.</p>
+              <p class="contact-page-email">
+                Prefer email?
+                <a class="email-address" id="contact-email" href="mailto:jon@javascriptairlines.com">jon@javascriptairlines.com</a>
+              </p>
+            </div>
+                  <label for="mySelector">Choose a preferred plane:</label>
+                    <select id="mySelector" class="selector">
+                        <option value="">-- Select a Plane --</option>
+                     </select>
+
+            <form class="contact-form" action="#" method="POST" novalidate>
+              <div class="form-row">
+                <label class="form-field">
+                  <span>First name</span>
+                  <input id="first" type="text" name="first" maxlength="100" autocomplete="given-name">
+                </label>
+                <label class="form-field">
+                  <span>Last name</span>
+                  <input id="last" type="text" name="last" maxlength="100" autocomplete="family-name">
+                </label>
+              </div>
+              <label class="form-field">
+                <span>Email</span>
+                <input id="email" type="email" name="email" maxlength="100" autocomplete="email">
+              </label>
+              <label class="form-field">
+                <span>Message</span>
+                <textarea id="message" name="comments" rows="5" maxlength="500" placeholder="Where do you want to go?"></textarea>
+              </label>
+              <fieldset class="form-choices">
+                <legend>What type of traveler are you?</legend>
+                <br><label><input type="radio" name="type" value="client" checked> Adventure Seeker</label>
+                <br><label><input type="radio" name="type" value="prospect"> Business Professional</label>
+                <br><label><input type="radio" name="type" value="student"> Exchange Student</label>
+                <br><label><input type="radio" name="type" value="other"> Other</label>
+              </fieldset>
+              <button class="button button-primary" id="send" type="submit">Send message <span aria-hidden="true">↗</span></button>
+              <p class="form-errors" id="error" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </div>
+    
+
+
+
+
+
+
+</div>
+  <div class="space">
+  </div>
+  </div>
+  <div class="space">
+  </div>
+  
+  <script src="order.js"></script>
+
+
+
+
+</body>
+
+</html>

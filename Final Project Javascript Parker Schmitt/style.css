@@ -1,0 +1,388 @@
+
+h1{
+color: #2563eb;
+
+}
+h5 {
+ color: red;
+ font-size: 150%;
+}
+
+
+
+
+.selector {
+  width: 100%;
+  padding: 8px;
+  margin-top: 10px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+.space {
+  width: 30px;
+}
+body {
+  background: white;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding-top: 50px;
+  background-image: url("background.jpg");
+  background-size: cover;
+  background-position: center; 
+  background-repeat: no-repeat; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.plane-container {
+  position: relative;
+  display: inline-block;
+  animation: flyIn 1.5s ease-out forwards;
+}
+@keyframes flyIn {
+  0% {
+    transform: translateX(-100vw) rotate(-10deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0) rotate(0deg);
+    opacity: 1;
+  }
+}
+.plane-img {
+  width: 600px;
+  max-width: 90vw;
+  height: auto;
+}
+.menu-buttons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 10px;
+}
+
+.menu-buttons a {
+  background: white;
+  color: #333;
+  padding: 8px 16px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 20px;
+  border: 2px solid #333;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: 0.2s;
+}
+
+.menu-buttons a:hover {
+  background: #2563eb;
+  color: white;
+}
+ .card-container {
+display: flex;
+justify-content: center;
+padding: 20px;
+font-family: Arial, sans-serif;
+}
+
+.card {
+background: #ffffff;
+width: 300px;
+border-radius: 12px;
+overflow: hidden;
+box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.card:hover {
+transform: translateY(-8px);
+box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-img {
+width: 100%;
+height: 180px;
+object-fit: cover;
+}
+
+.card-content {
+padding: 20px;
+}
+
+.card-content h3 {
+margin-top: 0;
+margin-bottom: 10px;
+color: #333;
+font-size: 1.25rem;
+}
+
+.card-content p {
+color: #666;
+font-size: 0.95rem;
+line-height: 1.5;
+margin-bottom: 20px;
+}
+
+
+.card-btn {
+display: inline-block;
+background-color: #007BFF;
+color: white;
+padding: 8px 16px;
+text-decoration: none;
+border-radius: 4px;
+font-size: 0.9rem;
+font-weight: bold;
+transition: background-color 0.2s ease;
+}
+
+.card-btn:hover {
+background-color: #0056b3;
+}
+
+.card {
+  width: 300px;
+  height: 380px;
+  perspective: 1000px;
+  background: transparent;
+  box-shadow: none;
+  overflow: visible;
+}
+
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.7s;
+  transform-style: preserve-3d;
+}
+
+
+.card:hover .card-inner {
+  transform: rotateY(180deg);
+}
+
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  border-radius: 12px;
+  overflow: hidden;
+  background: white;
+}
+
+
+.card-front {
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.card-back {
+  transform: rotateY(180deg);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  box-sizing: border-box;
+  background: white;
+}
+
+
+.card-back h3 {
+  color: #2563eb;
+}
+
+.card-back p {
+  color: #555;
+  line-height: 1.6;
+}
+
+.aboutus {
+    
+  background-size: cover;       
+  background-position: center; 
+  background-repeat: no-repeat; 
+  display: flex;
+  width: 90%;
+  height: 120%;
+  padding: 10px;
+  border: 5px solid gray;
+  margin: 0 auto;
+  color: white;
+}
+.gradient-header {
+  font-size: 4.5rem;
+  font-weight: 900;
+text-align: center;
+  text-transform: uppercase;
+  color: transparent;
+  -webkit-text-stroke: 2px white;
+  transition: color 0.3s ease;
+}
+.gradient-header2 {
+  font-size: 4.5rem;
+  font-weight: 900;
+  text-align: center;
+  text-transform: uppercase;
+  color: transparent;
+  
+  transition: color 0.3s ease;
+}
+.p1 {
+  color: white;
+  font-size: 300%;
+  font-family: Arial, sans-serif;
+  font-weight: 300px;
+  text-align: center;
+}
+    .airplane-video {
+      width: 450px;
+      height: 450px;
+      object-fit: cover;
+      clip-path: url(#weird-mask);
+    }
+.card-container-second {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-second {
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-second:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-second img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content-second {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-content-second h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+}
+
+.card-content-second p {
+  margin: 0 0 16px;
+  color: #555;
+  line-height: 1.5;
+  flex-grow: 1; 
+}
+
+.btn-second {
+  display: inline-block;
+  text-align: center;
+  padding: 10px 16px;
+  background-color: #007bff;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.btn-second:hover {
+  background-color: #0056b3;
+}
+h3 {
+  color: black;
+  font-size: 200%;
+}
+
+.planes {
+  display: grid;
+  
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.p11 {
+  color: white;
+  font-size: 300%;
+  font-family: Arial, sans-serif;
+  font-weight: 300px;
+  text-align: center;
+}
+h6 {
+  color: white;
+  font-size: 300%;
+  font-family: Arial, sans-serif;
+  font-weight: 300px;
+  text-align: center;
+}
+.p12 {
+  color: white;
+  font-size: 200%;
+  font-family: Arial, sans-serif;
+  font-weight: 300px;
+  text-align: center;
+}
+.view {
+
+  background-image: url("formbackground.jpg");
+  background-size: cover;      
+  background-position: center; 
+  background-repeat: no-repeat; 
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+  border-radius: 4px;
+  
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+
+
+
+}
+
+
+.form-header {
+  
+  font-size: 2rem;
+  font-weight: bold;
+  font-style: Italic;
+  margin-bottom: 1rem;
+  color: black; 
+  border-radius: 20px;
+}
+.view {
+border-radius: 20px;
+
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+  }
